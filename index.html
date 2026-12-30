@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Jebastin Sudhagar Dhanasinghrajan, software quality and test automation engineer.">
+  <title>Jebastin Sudhagar Dhanasinghrajan | Quality Engineering</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Jebastin home">JSD<span>.</span></a>
+    <nav aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#approach">Approach</a>
+      <a href="#research">Research</a>
+      <a class="nav-link" href="https://github.com/jebastinsu">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Software quality · Automation · Engineering leadership</p>
+        <h1>Jebastin Sudhagar<br>Dhanasinghrajan</h1>
+        <p class="hero-lede">I build test automation and quality systems that make software changes easier to validate, run, and understand.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/jebastinsu">GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-aside" aria-label="Areas of focus">
+        <div class="aside-label">Focus</div>
+        <p>Automation frameworks</p>
+        <p>Test architecture</p>
+        <p>Execution visibility</p>
+        <p>Functional review evidence</p>
+      </div>
+    </section>
+
+    <section class="intro band">
+      <div class="section-kicker">Profile</div>
+      <div class="intro-copy">
+        <p class="intro-statement">My work sits where test design, platform engineering, and delivery meet.</p>
+        <p>I have led the architecture and foundational work for shared automation systems, helped teams author tests without requiring every tester to write code, and built reporting that turns execution data into a usable view of quality.</p>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2>From test authoring to team-wide visibility</h2>
+        </div>
+        <p class="section-note">A project account from my IBM Tech Lead experience in 2019.</p>
+      </div>
+
+      <article class="case-card">
+        <div class="case-topline">
+          <div>
+            <p class="eyebrow">IBM · Tech Lead · February–August 2019</p>
+            <h3>Shared NLP-based test automation framework</h3>
+          </div>
+          <span class="case-index">01</span>
+        </div>
+        <p class="case-summary">I led the planning, architecture, and foundational implementation with one colleague. The goal was to give five Cigna engagement teams a common automation framework and shared execution metrics. In 2019, before generative coding assistants were a routine part of QA workflows, the constrained English-like test format made automation approachable for testers who did not routinely write code.</p>
+
+        <div class="case-grid">
+          <div>
+            <h4>How it worked</h4>
+            <p>Testers wrote English-like steps in text files, such as <code>click on the &lt;login&gt; button</code>. OpenNLP tokenized the words; the framework matched action phrases to supported actions. Angle-bracket locator keys resolved through organized Java property files loaded and indexed in memory.</p>
+            <p>Reusable steps, including login flows, could be composed into individual cases or suites. Custom threads ran cases in parallel, with a separate browser session per test. The framework supported Chrome, Firefox, Opera, and Safari, and connected to Jenkins and Sauce Labs.</p>
+          </div>
+          <div>
+            <h4>Distribution and reporting</h4>
+            <p>I published framework snapshots to Artifactory as Maven dependencies so feature teams could use the shared utilities in their own tests.</p>
+            <p>I also built Statfox with Java, Spring Boot, React, and MongoDB. Framework runs wrote execution records directly to MongoDB under an ID formed from the application name and execution timestamp. Statfox showed recent runs, duration, trends, and drill-down details.</p>
+          </div>
+        </div>
+
+        <div class="impact-row" aria-label="Reported project outcomes">
+          <div class="impact">
+            <span class="impact-number">~3 days <span aria-hidden="true">→</span> ~4 hours</span>
+            <span class="impact-label">Same regression set, executed in parallel</span>
+          </div>
+          <div class="impact">
+            <span class="impact-number">~20–30</span>
+            <span class="impact-label">Test cases authored or converted per day, a mix of both</span>
+          </div>
+          <div class="impact">
+            <span class="impact-number">5 teams</span>
+            <span class="impact-label">Polaris, PLB, Channel Management, Benefit Administrator, and Viper</span>
+          </div>
+        </div>
+        <p class="evidence-note">Reported project figures are approximate.</p>
+      </article>
+
+      <article class="side-project">
+        <div class="side-project-number">02</div>
+        <div class="side-project-body">
+          <p class="eyebrow">Research prototype · 2026</p>
+          <h3>Agentic Quality Manager</h3>
+          <p>An experimental implementation and research proposal for requirements-first functional change review. AQM separates a requirements-only planning request from later code-aware review, records browser and HTTP evidence against a build ID, and escalates when evidence is incomplete or risk is high.</p>
+          <p>The current repository includes a local prototype, product requirements, a prior-art review, and an unreviewed technical-report draft. No real-pull-request evaluation or production deployment has been completed.</p>
+          <div class="chip-row">
+            <span>Python</span><span>JavaScript</span><span>Playwright</span><span>HTTP/JSON</span><span>MCP</span>
+          </div>
+          <a class="text-link" href="https://github.com/jebastinsu/agentic-quality-manager">Project repository <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section id="approach" class="approach-section">
+      <div class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Engineering approach</p>
+            <h2>Make quality visible and repeatable</h2>
+          </div>
+          <p class="section-note">I focus on systems that give teams a clear path from an expected behavior to the evidence used to judge a change.</p>
+        </div>
+        <div class="principles">
+          <article><span>01</span><h3>Trace the expectation</h3><p>Keep requirements, test cases, and outcomes connected so reviewers can see what each check covers.</p></article>
+          <article><span>02</span><h3>Design for reuse</h3><p>Give teams shared components and a common execution path while leaving application-specific tests with the feature teams.</p></article>
+          <article><span>03</span><h3>Expose the signal</h3><p>Show run status, elapsed time, history, and gaps in one place so teams can act on results.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="section research-section">
+      <div class="research-copy">
+        <p class="eyebrow">Writing and research</p>
+        <h2>Implementation-blind test planning for functional review</h2>
+        <p>The draft explores whether test obligations derived from an approved requirements packet can provide independent evidence for pull-request review. It is explicitly a proposal: effectiveness, human effort, and production reliability have not been measured.</p>
+        <p>Related work includes the 2019 ICSE study of test-driven code review. AQM focuses on a separate workflow involving requirements-derived planning, a frozen plan, code-aware assessment, runtime evidence, and explicit escalation.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/jebastinsu/agentic-quality-manager/blob/main/research/manuscript.pdf">Read draft PDF <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://github.com/jebastinsu/agentic-quality-manager/blob/main/PRD.md">Read product requirements <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="research-aside">
+        <p class="eyebrow">Current status</p>
+        <ul>
+          <li>Draft technical report</li>
+          <li>Author review pending</li>
+          <li>Prior-art citation added</li>
+          <li>No peer review or indexing claimed</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="wordmark" href="#top">JSD<span>.</span></a>
+      <p>Quality engineering through clear systems and useful evidence.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/jebastinsu">GitHub</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+    <small>© 2026 Jebastin Sudhagar Dhanasinghrajan</small>
+  </footer>
+</body>
+</html>
